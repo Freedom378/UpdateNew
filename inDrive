@@ -1,0 +1,9 @@
+{
+  "showDialog": true,
+  "latestVersionCode": 1469,
+  "latestVersionName": "5.138.1",
+  "title": "UPDATE AVAILABLE",
+  "message": "Get the newest features and improvements.",
+  "UpdateButtonText": "UPDATE",
+  "UpdateButtonUrl": "https://play.google.com/store/apps/details?id=com.yourapp.packagename"
+}
